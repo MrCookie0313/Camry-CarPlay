@@ -104,15 +104,17 @@
 - HUD 上的箭头可能比仪表晚出来。实车上看到约 150 米才显示，看来是车自己定的
 - 原厂桌面上的卡片不会显示 CarPlay 的内容
 
-## 界面
+## 1.1.0 界面预览
 
-图片由应用自己的界面代码画出来，手机名、用时、车速都是示例数据。
+以下截图由 1.1.0 的界面测试渲染，分辨率为 1280 × 720。手机名、用时和车速为示例数据。正式版隐藏了调试页入口。
 
 | 白天，未连接 | 连接中 |
 |---|---|
 | ![未连接](screenshots/idle-day.png) | ![连接中](screenshots/connecting.png) |
 | **连接失败，直接写出原因** | **切换手机** |
 | ![连接失败](screenshots/failed.png) | ![切换手机](screenshots/phones.png) |
+| **常用设置** | **有线连接** |
+| ![常用设置](screenshots/common.png) | ![有线连接](screenshots/wired.png) |
 | **导航** | **媒体** |
 | ![导航](screenshots/navigation.png) | ![媒体](screenshots/media.png) |
 | **基础** | **显示** |
@@ -120,9 +122,11 @@
 | **HUD 测试** | **日志** |
 | ![HUD 测试](screenshots/debug-hud.png) | ![日志](screenshots/logs.png) |
 
-投屏时三指下滑出来的快捷面板：
+投屏时三指下滑可打开快捷控制面板。截图中的黑色区域在实车上显示投屏内容。
 
-![快捷面板](screenshots/quick.png)
+| 日间快捷控制 | 夜间快捷控制 |
+|---|---|
+| ![日间快捷面板](screenshots/quick-day.png) | ![夜间快捷面板](screenshots/quick.png) |
 
 ## 安装
 
